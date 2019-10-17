@@ -26,5 +26,6 @@ while True:
         print bear255
         time.sleep(1)
 
-source: [Configuring I2C | Adafruit](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/configuring-i2c)`\n`
+source: [Configuring I2C | Adafruit](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/configuring-i2c)
+
 source: [Pi Code | Adafruit](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/adafruit-pi-code)
