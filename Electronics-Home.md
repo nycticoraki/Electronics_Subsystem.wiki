@@ -5,7 +5,7 @@ This will be the hub of all documentation for Astrohawk II's electronics bay.
 
 # Block Diagram
 The system block diagram is as follows:
-https://github.com/Nycticoraci/Electronics_Subsystem/blob/master/doc/block_diagram_v1.0.png
+![](https://github.com/Nycticoraci/Electronics_Subsystem/blob/master/doc/block_diagram_v1.0.png)
 
 # Circuit Diagram
 The current circuit diagram for the project is as seen below:
