@@ -10,3 +10,6 @@ The system block diagram is as follows:
 # Circuit Diagram
 The current circuit diagram for the project is as seen below:
 ![](https://github.com/Nycticoraci/Electronics_Subsystem/blob/master/doc/circuit_diagram_v1.0.png)
+
+# Bill of Materials
+The Camera is a Raspberry pi camera v2.1
