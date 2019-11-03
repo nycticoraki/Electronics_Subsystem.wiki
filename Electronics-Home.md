@@ -12,3 +12,4 @@ The current circuit diagram for the project is as seen below:
 ![](https://github.com/Nycticoraci/Electronics_Subsystem/blob/master/doc/circuit_diagram_v1.0.png)
 
 # Bill of Materials
+* [IMU](IMU)
