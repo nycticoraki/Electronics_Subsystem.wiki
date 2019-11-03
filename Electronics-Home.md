@@ -14,6 +14,6 @@ The current circuit diagram for the project is as seen below:
 # Bill of Materials
 * [IMU](IMU)
 * [Altimeter](Altimeter)
-* [Raspberry Pi](Raspberry Pi)
+* [Raspberry Pi](Raspberry-Pi)
 * [Camera](Camera)
 * [Battery](Power)
