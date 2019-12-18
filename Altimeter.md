@@ -30,8 +30,8 @@ while True:
         time.sleep(1)
 
 # References
-[MPL3115A2 - I2C Barometric Pressure/Altitude/Temperature Sensor](https://www.adafruit.com/product/1893)
-[Configuring I2C | Adafruit](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/configuring-i2c)
-[Pi Code | Adafruit](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/adafruit-pi-code)
-[CircuitPython](https://learn.adafruit.com/using-mpl3115a2-with-circuitpython/circuitpython)
-[Using MPL3115A2 with CircuitPython](https://learn.adafruit.com/using-mpl3115a2-with-circuitpython/overview)
+1. [MPL3115A2 - I2C Barometric Pressure/Altitude/Temperature Sensor](https://www.adafruit.com/product/1893)
+1. [Configuring I2C | Adafruit](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/configuring-i2c)
+1. [Pi Code | Adafruit](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/adafruit-pi-code)
+1. [CircuitPython](https://learn.adafruit.com/using-mpl3115a2-with-circuitpython/circuitpython)
+1. [Using MPL3115A2 with CircuitPython](https://learn.adafruit.com/using-mpl3115a2-with-circuitpython/overview)
