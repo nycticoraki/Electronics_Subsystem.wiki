@@ -1,4 +1,7 @@
-Set-Up
+# Introduction
+Altimeter documentation goes here.
+
+# Setup Notes
 1. sudo apt-get install -y python-smbus
 2. sudo apt-get install -y i2c-tools
 3. sudo raspi-config
@@ -26,6 +29,9 @@ while True:
         print bear255
         time.sleep(1)
 
-source: [Configuring I2C | Adafruit](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/configuring-i2c)
-
-source: [Pi Code | Adafruit](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/adafruit-pi-code)
+# References
+[MPL3115A2 - I2C Barometric Pressure/Altitude/Temperature Sensor](https://www.adafruit.com/product/1893)
+[Configuring I2C | Adafruit](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/configuring-i2c)
+[Pi Code | Adafruit](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/adafruit-pi-code)
+[CircuitPython](https://learn.adafruit.com/using-mpl3115a2-with-circuitpython/circuitpython)
+[Using MPL3115A2 with CircuitPython](https://learn.adafruit.com/using-mpl3115a2-with-circuitpython/overview)
