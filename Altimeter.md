@@ -6,7 +6,7 @@ Altimeter documentation goes here.
 2. sudo apt-get install -y i2c-tools
 3. sudo raspi-config
 
-`
+
 import smbus
 import time
 bus = smbus.SMBus(0)
@@ -29,7 +29,6 @@ while True:
         print bearing
         print bear255
         time.sleep(1)
-`
 
 
 # References
