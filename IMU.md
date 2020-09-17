@@ -8,6 +8,7 @@ Instructions for setting up with circuit python are located below.
 `sudo pip3 install adafruit-circuitpython-bno055`
 
 ## Example program to run (pulled from adafruit's website):
+```python
     import board
     import busio
     import adafruit_bno055
@@ -21,6 +22,6 @@ Instructions for setting up with circuit python are located below.
     print('Quaternion: {}'.format(sensor.quaternion))
     print('Linear acceleration (m/s^2): {}'.format(sensor.linear_acceleration))
     print('Gravity (m/s^2): {}'.format(sensor.gravity))
-
+```
 # References
 [Adafruit 9-DOF Absolute Orientation IMU Fusion Breakout – BNO055](https://www.adafruit.com/product/2472?gclid=CjwKCAjwldHsBRAoEiwAd0JybUjsOiDnBxB9iZ4e-Qh6fZuGRtwyITV67MrHd8xyJel31RfhDPS5qhoCvvIQAvD_BwE)
