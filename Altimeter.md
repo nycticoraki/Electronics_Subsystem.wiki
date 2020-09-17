@@ -5,7 +5,7 @@ Altimeter documentation goes here.
 1. sudo apt-get install -y python-smbus
 2. sudo apt-get install -y i2c-tools
 3. sudo raspi-config
-
+```python
 import smbus
 import time
 bus = smbus.SMBus(0)
@@ -28,8 +28,7 @@ while True:
         print bearing
         print bear255
         time.sleep(1)
-
-
+```
 
 # References
 1. [MPL3115A2 - I2C Barometric Pressure/Altitude/Temperature Sensor](https://www.adafruit.com/product/1893)
