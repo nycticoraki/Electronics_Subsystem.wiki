@@ -3,8 +3,11 @@ This page discusses methods available for visualizing data from the IMU sensor.
 
 # Methods
 1. Stream on http server
-2. Stream via websocket
-3. Using python to setup a connection to the pi and read data directly, visualizing with matplotlib and FuncAnimation
+2. Using python to setup a connection to the pi and read data directly, visualizing with matplotlib and FuncAnimation
+
+# QOL's
+> Store csv records in a database hosted with heroku.
+> Setup a website with github pages
 
 # References
 (put external links here)
