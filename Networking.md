@@ -1,14 +1,11 @@
 # Networking
 
 ### Using an SSH tunnel
-add description on how to access the webapp when ssh'ing into the pi
+ ssh -L 5000:IP:5000 USER@PI_IP
 
 ### Running the Flask WebApp
-`flask run --host=0.0.0.0`
-
-### Methods
-1. Have the client send a GET request for a specific sensor and its respective data. Package the data into JSON format and return it to the client.
-2. If using a HTTP request is too slow for this, have a websocket on a different port for each client that requests sensor data.
+sudo python3 app.py
+Access through localhost:5000 on the machine you are running it on
 
 ### Possible Issues
 1. If Flask uses multithreading for handling multiple users, there could be an issue with concurrent read/write operations on the GPIO pins
