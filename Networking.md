@@ -5,6 +5,7 @@
 
 ### Running the Flask WebApp
 sudo python3 app.py
+
 Access through localhost:5000 on the machine you are running it on
 
 ### Possible Issues
