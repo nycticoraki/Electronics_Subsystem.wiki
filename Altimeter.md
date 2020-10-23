@@ -31,6 +31,7 @@ while True:
 ```
 
 # References
+1. [DataSheet](https://cdn-shop.adafruit.com/datasheets/1893_datasheet.pdf)
 1. [MPL3115A2 - I2C Barometric Pressure/Altitude/Temperature Sensor](https://www.adafruit.com/product/1893)
 1. [Configuring I2C | Adafruit](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/configuring-i2c)
 1. [Pi Code | Adafruit](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/adafruit-pi-code)
